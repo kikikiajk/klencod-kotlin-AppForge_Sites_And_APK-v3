@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.AppForge" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#121212</item>
+        <item name="android:navigationBarColor">#181818</item>
+    </style>
+</resources>
